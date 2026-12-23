@@ -35,7 +35,7 @@ This checklist is a preparation aid. It does not replace the rules or the requir
   - equipment on the FCC Covered List;
   - products made by an entity on the Covered List, the Department of Commerce Entity List or the Department of Defense list of Chinese military companies, or by its affiliates or subsidiaries;
   - products made by an entity owned or controlled by, or affiliated with, a person or entity suspended or debarred from federal procurement;
-  - products that contain devices or product components made by an entity on one of the three lists named above.
+  - products that contain devices or product components made by an entity on one of the three lists named above, or by its affiliates or subsidiaries.
 - [ ] The supply chain has been checked against the last point. The exclusion reaches components, so module and component suppliers matter.
 
 The exact words of the rules and of the 2024 Order for each of these points are in [scope.md](scope.md).
@@ -46,7 +46,7 @@ An affiliate is a person that owns or controls, is owned or controlled by, or is
 
 **Rule.** Source: 47 CFR 8.203(j) and (m).
 
-The program certifies an "IoT product": the device plus the product components needed to use it beyond basic operational features. The rules name three types of component: specialty networking or gateway hardware, companion application software, and backends such as cloud services. External third-party components outside the manufacturer's control are excluded.
+The program certifies an "IoT product": the device plus the product components that are necessary to use it beyond basic operational features. The rules name three types of component: specialty networking or gateway hardware, companion application software, and backends such as cloud services. External third-party components outside the manufacturer's control are excluded.
 
 - [ ] List every part of the product: device, firmware, companion applications for each platform, cloud services, hubs or gateways.
 - [ ] For each part, record who develops it and who operates it (your company, a design or manufacturing partner, a cloud provider).

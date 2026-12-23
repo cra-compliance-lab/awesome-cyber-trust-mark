@@ -104,7 +104,7 @@ The points below are proposals. They can change before they become rules. Paragr
 
 - Each CLA samples at least three percent of the products it certified or renewed in the prior calendar year.
 - The grantee provides a sample within 30 days of a request.
-- Surveillance testing takes place at a CLA-run laboratory or a recognized CyberLAB, not at a manufacturer's in-house laboratory. For certification testing, in-house laboratories remain allowed.
+- Surveillance testing takes place at a CLA-run laboratory or a recognized CyberLAB, not at a manufacturer's in-house laboratory. The 2024 Order allows in-house laboratories for certification testing. The proposed application rule asks for a report from "an accredited and recognized CyberLAB" (proposed 8.208(e)(6)), and one commenter has asked the FCC to make clear that this still includes in-house laboratories.
 - The Bureau may start ad hoc surveillance after a large cyber event. Complaints go through a defined process.
 
 **Administrators**

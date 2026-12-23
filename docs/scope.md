@@ -2,9 +2,9 @@
 
 *Last checked against the sources: 2026-12-23. The FCC program page was read on that day; it showed "Updated: Wednesday, November 25, 2026".* Part of [Awesome Cyber Trust Mark](../README.md).
 
-This page backs every statement in the scope diagram with the words of the FCC. Nothing here is this list's own interpretation: the left column is the statement, the right column is the official text, quoted exactly.
+This page backs every statement in the scope diagram with the words of the FCC. In each table the left column is the statement and the right column is the official text, quoted exactly. The last section is this list's own caution about what the wording does not settle.
 
-![What the U.S. Cyber Trust Mark program covers: wireless consumer IoT products; the product includes the device and the gateway hardware, companion app and backend that are necessary to use it; wired-only devices, personal computers, smartphones, routers, FDA-regulated medical devices, NHTSA-regulated motor vehicles, enterprise and industrial products, Covered List equipment and products of listed entities are not covered.](../assets/what-is-certified.png)
+![What the U.S. Cyber Trust Mark program covers: wireless consumer IoT products; the product includes the device and the gateway hardware, companion app and backend that are necessary to use it beyond basic operation; wired-only devices, personal computers, smartphones, routers, FDA-regulated medical devices, NHTSA-regulated motor vehicles, enterprise and industrial products, Covered List equipment and products of listed entities are not covered.](../assets/what-is-certified.png)
 
 Traditional Chinese version of the diagram: [what-is-certified.zh-Hant.png](../assets/what-is-certified.zh-Hant.png).
 
@@ -22,7 +22,7 @@ The scope can change. The Order describes it as the scope of the *initial* progr
 - [What the product includes](#what-the-product-includes)
 - [What is outside the product](#what-is-outside-the-product)
 - [What is not covered](#what-is-not-covered)
-- [Who may not take part](#who-may-not-take-part)
+- [Whose products are excluded](#whose-products-are-excluded)
 - [What this page does not settle](#what-this-page-does-not-settle)
 
 ## What is covered
@@ -41,7 +41,7 @@ The scope can change. The Order describes it as the scope of the *initial* progr
 
 | Statement | Official text | Source |
 |---|---|---|
-| The product is the device plus the components that are necessary to use it. | "IoT product. An IoT device and any additional product components (e.g., backend, gateway, mobile app) that are necessary to use the IoT device beyond basic operational features, including data communications links to components outside this scope but excluding those external components and any external third-party components that are outside the manufacturer's control." | 47 CFR 8.203(j) |
+| The product is the device plus the components that are necessary to use it beyond basic operational features. | "IoT product. An IoT device and any additional product components (e.g., backend, gateway, mobile app) that are necessary to use the IoT device beyond basic operational features, including data communications links to components outside this scope but excluding those external components and any external third-party components that are outside the manufacturer's control." | 47 CFR 8.203(j) |
 | | "We adopt the NIST definition of an 'IoT product.'" | FCC 24-26, para. 21 |
 | The IoT device: internet-connected, able to intentionally emit radio-frequency energy, with at least one sensor or actuator and at least one network interface. | "IoT device. (1) An internet-connected device capable of intentionally emitting radiofrequency energy that has at least one transducer (sensor or actuator) for interacting directly with the physical world; coupled with (2) At least one network interface (e.g., Wi-Fi, Bluetooth) for interfacing with the digital world." | 47 CFR 8.203(i) |
 | The three types of component: gateway hardware, companion app, backend. | "Product components. Hardware devices, plus supporting components that generally fall into three main types per NISTIR 8425: specialty networking/gateway hardware (e.g., a hub within the system where the IoT device is used); companion application software (e.g., a mobile app for communicating with the IoT device); and backends (e.g., a cloud service, or multiple services, that may store and/or process data from the IoT device)." | 47 CFR 8.203(m) |
@@ -71,7 +71,7 @@ The scope can change. The Order describes it as the scope of the *initial* progr
 | Equipment on the FCC Covered List. | "All communications equipment on the Covered List, as established pursuant to 47 CFR 1.50002;" | 47 CFR 8.204(a) |
 | Products of the entities named in 47 CFR 8.204. | See the next section. | 47 CFR 8.204 |
 
-## Who may not take part
+## Whose products are excluded
 
 Section 8.204 opens with: "All consumer IoT products produced by sources listed in this subpart are prohibited from obtaining use of the FCC IoT Label under this subpart. This includes:"
 

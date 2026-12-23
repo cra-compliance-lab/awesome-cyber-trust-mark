@@ -56,7 +56,7 @@ Three words are easy to confuse:
 |---|---|---|---|
 | Cybersecurity labeling authorization (grant) | 標示授權 | The authorization issued by a CLA that lets a product display the label | 47 CFR 8.205, 8.209 |
 | Trademark Use Agreement | 商標使用協議 | The agreement with the FCC that a CLA must sign before it may authorize use of the Mark | DA 24-1241 |
-| Renewal | 換證 | Proposed: re-evaluation of a certified product every three years | DA 26-1162 (proposed) |
+| Renewal | 換證 | Re-evaluation of a certified product. The 2024 Order requires grantees to renew; the proposed interval is three years | FCC 24-26, para. 122; DA 26-1162 (proposed) |
 | Post-market surveillance | 上市後監督 | Checks by CLAs on certified products after they reach the market | 47 CFR 8.220(g); DA 26-1162 |
 | Ad hoc surveillance | 臨時性監督 | Proposed: additional surveillance in response to large cyber events | DA 26-1162 (proposed) |
 | Sample Test Plan | 抽樣測試計畫 | Proposed: a CLA's yearly plan for selecting and testing surveillance samples | DA 26-1162 (proposed) |

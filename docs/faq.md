@@ -66,7 +66,7 @@ Every applicant must designate an agent located in the United States for service
 
 ### Does the place of manufacture matter?
 
-The rules in force do not exclude a product because of where it is made. They exclude products made by entities on the FCC Covered List, the Department of Commerce Entity List or the Department of Defense list of Chinese military companies, by their affiliates or subsidiaries, and by entities owned or controlled by, or affiliated with, a person suspended or debarred from federal procurement. They also exclude products that contain devices or product components made by an entity on one of those three lists. A further notice from 2024 on additional disclosures related to national security is still pending. *Source: 47 CFR 8.204; FCC program page.*
+The rules in force do not exclude a product because of where it is made. They exclude products made by entities on the FCC Covered List, the Department of Commerce Entity List or the Department of Defense list of Chinese military companies, by their affiliates or subsidiaries, and by entities owned or controlled by, or affiliated with, a person suspended or debarred from federal procurement. They also exclude products that contain devices or product components made by an entity on one of those three lists, or by its affiliates or subsidiaries. A further notice from 2024 on additional disclosures related to national security is still pending. *Source: 47 CFR 8.204; FCC program page.*
 
 ### Can a laboratory outside the United States become a CyberLAB?
 
@@ -84,7 +84,7 @@ They have not been adopted. They will build on NIST IR 8425. Two sets of recomme
 
 ### Does the test cover only the device?
 
-No. The rules define the product as the device plus the components needed to use it, such as a gateway, a companion application and a cloud backend. The recommended profile has separate parts for the device, the mobile application and the cloud backend. *Source: 47 CFR 8.203(j) and (m); National Label Profile 3.0 (recommended).*
+No. The rules define the product as the device plus the components that are necessary to use it beyond basic operational features, such as a gateway, a companion application and a cloud backend. The recommended profile has separate parts for the IoT product, the mobile application and the cloud backend. *Source: 47 CFR 8.203(j) and (m); National Label Profile 3.0 (recommended).*
 
 ### Will test reports from other schemes be accepted, such as EN 18031 or ETSI EN 303 645?
 

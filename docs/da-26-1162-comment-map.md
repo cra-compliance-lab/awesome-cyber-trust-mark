@@ -1,6 +1,6 @@
 # Comment map for DA 26-1162
 
-*Covers the 25 comments with documents that were posted in PS Docket No. 23-239 by 2026-12-23, 13:00 U.S. Eastern Time. Last checked: 2026-12-23.* Part of [Awesome Cyber Trust Mark](../README.md).
+*Covers 25 of the 28 comments with documents that had been posted in PS Docket No. 23-239 by 2026-12-23, 13:00 U.S. Eastern Time. The other three are listed below as not yet read. Last checked: 2026-12-23.* Part of [Awesome Cyber Trust Mark](../README.md).
 
 On 2026-10-27 the FCC's Public Safety and Homeland Security Bureau asked for comment on label design, certification renewal and post-market surveillance for the U.S. Cyber Trust Mark ([Public Notice DA 26-1162](https://docs.fcc.gov/public/attachments/DA-26-1162A1.pdf)). Comments were due on 2026-12-23. Reply comments are due on **2027-01-07**.
 
@@ -105,7 +105,8 @@ Dates are the "Date Received" shown on each ECFS filing page.
 - **A critical set that is always tested:** [RFSL], [NCF], [FDD], [Oktenli], [ACERT], [Greenwood], [PTI], [The One Lab†][TheOneLab], and [NEMA] if a percentage is kept. [CTA] asks for a common set of critical requirements as part of uniform renewal tests. [AHAM] sees potential merit and will address it with the technical requirements.
 - **Rotation, so that the same requirements are not left out every time:** [RFSL], [NCF], [FDD], [Oktenli], [Greenwood], [The One Lab†][TheOneLab]. [NEMA] would bar the same subset at consecutive renewals unless the product has not changed.
 - **One round of testing.** The proposed text has the applicant file a CyberLAB report on 70% and the CLA re-evaluate 70%.
-  - The CLA selects first and then relies on the laboratory's report: [RFSL], [NEMA], [NCF], [Oktenli], [Greenwood], [The One Lab†][TheOneLab].
+  - The CLA selects first and then relies on the laboratory's report: [RFSL], [NCF], [The One Lab†][TheOneLab].
+  - The selection is made before the test is ordered: [Oktenli], [Greenwood], and [NEMA] if a percentage is kept.
   - The CLA first tests what the report left out: [Elavala].
   - The grantee contracts the laboratory and the CLA does not test: [CTA].
   - [ANAB] offers alternative rule texts that depend on what the Bureau intends; under one of them the CLA directs a CyberLAB to perform the evaluation.
@@ -132,10 +133,10 @@ Dates are the "Date Received" shown on each ECFS filing page.
 - **An express duty to notify the CLA of changes that could affect conformity:** [ACERT].
 - **Criteria for which changes need notice or re-evaluation; minor changes handled by the manufacturer's own change impact analysis:** [JEITA]. Only changes that affect compliance should trigger notice or reassessment: [PTI].
 - **A named list of changes that require notice,** such as the radio stack, the cryptographic library, the update mechanism and the backend: [RFSL].
-- **A focused check of the affected controls, not full recertification for each release:** [Alrawi].
+- **A focused check of the affected controls, not full recertification for each release:** [Alrawi]. A logged change, a statement of which evidence remains valid, and targeted verification of the affected functions: [Greenwood].
 - **A change-impact record that links versions to requirements and earlier evidence:** [Oktenli].
 - **For AI products, a material expansion of autonomous authority as a notifiable change:** [Doyle-Spare].
-- **Duties that already exist in ISO/IEC 17065:** [A2LA] (clause 7.10.1: the certification body tells clients about new or revised scheme requirements), [ACERT] (clause 7.10), [ANAB] (clause 4.1.2.2 k: the client informs the certification body of changes).
+- **Duties that already exist in ISO/IEC 17065:** for changes to the product, [ANAB] (clause 4.1.2.2 k: the client informs the certification body of changes) and [ACERT] (clause 7.10); for changes to the program's requirements, [A2LA] (clause 7.10.1: the certification body tells its clients and verifies implementation).
 
 ## 6. Timing and continuity of a certification
 
@@ -178,7 +179,7 @@ Dates are the "Date Received" shown on each ECFS filing page.
 - **The three percent rate:** a reasonable floor ([Schmidt]; [ACERT] with risk weighting; [Greenwood] with at least one sample); at least one sample a year and five percent for products with camera, audio or location capability ([NCF]); consider a minimum sample size or a stated detection objective ([NEMA]).
 - **What "sufficient testing" should mean:**
   - Coverage of requirements and firmware builds, not a statistic counted in units: [RFSL], [The One Lab†][TheOneLab].
-  - A risk-based selection of tests instead of a proportion or a statistical measure: [Element], [CTA].
+  - A risk-based approach instead of a proportion or a fixed statistical standard: [Element], [ACERT]. A consistent, risk-based baseline of assessments: [CTA].
   - Report which deployment paths were covered before setting a confidence target: [Alrawi].
   - Add testing for known vulnerabilities: [NEMA].
 - **After a failure:** test the manufacturer's other certified products ([Schmidt]); a timeline for notice, correction and termination ([NEMA], [NCF]); a graduated response ([ACERT]); a process for the grantee to challenge a finding ([AHAM]).
@@ -191,14 +192,14 @@ Dates are the "Date Received" shown on each ECFS filing page.
 
 **The proposal:** surveillance testing at a CLA-run laboratory or a recognized CyberLAB, not at a manufacturer's in-house laboratory, with a preference for the laboratory that did the original evaluation.
 
-- **Allow accredited in-house laboratories for surveillance testing:** [AHAM] (also for renewal, under CLA oversight), [PTI].
+- **Allow accredited in-house laboratories for surveillance testing:** [AHAM] (also for certification and renewal, under CLA oversight), [PTI]. [AHAM] also asks the FCC to make clear that the word "CyberLAB" in the proposed application and renewal rules still includes accredited, recognized in-house laboratories.
 - **Keep in-house laboratories out of surveillance testing:** [NCF], [Greenwood], [Doyle-Spare], [The One Lab†][TheOneLab] (define the exclusion by affiliation, including the company that designs or produces the product).
 - **Same laboratory or a different one:**
   - The CLA selects the most appropriate eligible laboratory: [A2LA].
   - The same laboratory by default, with a set share of samples to a second one: [The One Lab†][TheOneLab].
   - A different laboratory after a disputed result: [ACERT], [Greenwood].
 - **Keep the laboratory's testing and the CLA's decision distinct:** [A2LA], [CTA]. [ANAB] asks the FCC to say who performs evaluation that is not testing.
-- **Keep ISO/IEC 17025 as the standard for bodies that test (proposed 8.220(d)(1)):** [NCF], [Greenwood], [The One Lab†][TheOneLab].
+- **Keep ISO/IEC 17025 as the standard for bodies that test (proposed 8.220(d)(1)):** [NCF], [The One Lab†][TheOneLab]. [Greenwood] asks the FCC to state which requirements apply to the certification body, to the testing laboratory and to outsourced functions.
 - **Suspended or withdrawn accreditation, and the status of earlier test data:** [ANAB].
 
 ## 11. Product families and shared designs
@@ -214,17 +215,17 @@ Dates are the "Date Received" shown on each ECFS filing page.
 - **QR code and printed address:**
   - The QR code shown with the Mark: [FDD], [Element], [Singularity], [NCF], [Greenwood].
   - A printed address or code as well: a typed ID code and one fixed .gov address ([RFSL]); a printed FCC-controlled address and a lookup identifier ([Greenwood]).
-  - A printed URL optional, and the QR code pointing to an FCC-hosted page: [JEITA].
+  - A printed URL optional, and the QR code pointing to an FCC-hosted page: [JEITA]. The address on a domain controlled by the Commission: [NCF].
   - A short, standardized URL; the shield with a URL where the package cannot take other formats; the Mark in advertising without the QR code: [CTA].
   - Objective, testable readability criteria: [Shure].
-- **Small packages and type size:** smaller formats ([CTA], [JEITA], [Shure], [NCF], [NEMA]); 5 point as the minimum, with exceptions ([Element], [Greenwood]); 4 point ([PTI]).
+- **Small packages and type size:** smaller formats ([CTA], [JEITA], [Shure], [NCF], [NEMA]); 5 point as the minimum ([Greenwood]; [Element], with an exception where the package cannot take it); 4 point ([PTI]).
 - **Where the label goes:** on the packaging without marking the product ([Shure], [PTI]); alternatives to packaging for major appliances ([AHAM]).
 - **Label in the documentation:** in both online and physical documentation ([FDD], [AHAM], [Greenwood]); in one or the other ([JEITA]).
-- **Languages:** English and Spanish ([CTA], [NCF], [Greenwood]); workable if the program supplies the translations ([PTI], [AHAM] for the standardized fields); Spanish voluntary, or standard translations provided ([JEITA]).
+- **Languages:** English and Spanish ([CTA], [NCF], [Greenwood]); workable if the program supplies the translations ([PTI]; [AHAM] for the standardized fields, with translation of manufacturers' own pages encouraged but not required); Spanish voluntary, or standard translations provided ([JEITA]).
 - **Links to manufacturer websites:** [CTA], [AHAM].
-- **Hardware and software bill of materials status:** on Layer 2 ([CTA], [JEITA], [PTI]); keep it on Layer 1 ([VERTCITY]); [Element] questions its value.
+- **Hardware and software bill of materials status:** on Layer 2 ([CTA], [JEITA], [PTI]); on Layer 1 ([VERTCITY], [Greenwood]); [Element] questions its value.
 - **Support period wording:** "Support Period" as proposed ([AHAM], [Element]); "Security Support Period" ([CTA]); the security-update date stated separately ([NEMA]); periods by component ([PTI]).
-- **Lapsed certifications:** neutral wording for administrative lapses, and sale of stock labeled while the certification was valid ([AHAM]); a limited sell-through period and a useful lapse page ([NCF]); "does not currently have a valid certification" ([Element]).
+- **Lapsed certifications:** neutral wording for administrative lapses, and sale of stock labeled while the certification was valid ([AHAM]); a limited sell-through period and a useful lapse page ([NCF]); the word "currently" added to the notice ([Element]).
 - **Registry design:** version-aware information ([Perez]); a status history and a versioned API ([VERTCITY], [Greenwood]); machine-readable records with permanent addresses ([Singularity]).
 - **Disclosures:** keep to camera, audio and location ([AHAM]); add radio-frequency sensing ([RFSL], [Greenwood]); add biometric and similar data ([FDD], [Schmidt], [Greenwood]); add other personally identifiable information ([Element]).
 
