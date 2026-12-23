@@ -148,16 +148,16 @@ The [comment map](da-26-1162-comment-map.md) shows what commenters said about th
 
 ## Step 6. Start now with work that will not be wasted
 
-These steps follow from the rules in force or from points on which the recommendations agree, and most of them also serve other markets.
+Each step names its basis: a rule in force, a requirement of the recommended National Label Profile 3.0 (not adopted), or this list's own suggestion. Most of these steps also serve other markets.
 
-1. Decide the security support period for each product, and publish it.
-2. Set up a vulnerability intake channel and a disclosure policy.
-3. Maintain a software bill of materials for firmware, application and backend.
-4. Remove universal default passwords, and sign and verify software updates.
-5. Give every firmware, application and backend release a version that can be read from a running product.
-6. Keep a change log that records the security impact of each change. The rules already require a record of all changes that may affect compliance (47 CFR 8.215(a)(1)).
-7. Identify the agent for service of process in the United States.
-8. Keep the evidence already produced for other schemes, such as test reports for EN 18031 or ETSI EN 303 645. Whether the FCC will accept results from other schemes has not been decided. CTA and PTI asked for it in the comment round.
+1. Decide the security support period for each product, and publish it. Rule: the end date of the support period must be disclosed (47 CFR 8.208(f)).
+2. Set up a vulnerability intake channel and a disclosure policy. Recommended: Section 6.2.3 of the profile.
+3. Maintain a software bill of materials for firmware, application and backend. This list's suggestion. The rules ask for disclosure of whether one is maintained (47 CFR 8.222(b)(10)), and the profile asks for a declaration (Section 6.1.5).
+4. Remove universal default passwords, and sign and verify software updates. Recommended: Sections 7.2.2 and 7.6.1 of the profile.
+5. Give every firmware, application and backend release a version that can be read from a running product. This list's suggestion: it lets a laboratory record exactly what it tested.
+6. Keep a change log that records the security impact of each change. Rule: a record of all changes that may affect compliance is already required (47 CFR 8.215(a)(1)).
+7. Identify the agent for service of process in the United States. Rule: 47 CFR 8.208(i).
+8. Keep the evidence already produced for other schemes, such as test reports for EN 18031 or ETSI EN 303 645. This list's suggestion. Whether the FCC will accept results from other schemes has not been decided. CTA and PTI asked for it in the comment round.
 
 ## What not to do yet
 
