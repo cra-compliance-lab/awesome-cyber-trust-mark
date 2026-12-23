@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Awesome Cyber Trust Mark: social card</title>
+<!-- Source of assets/social-card.png (1200 x 627). The U.S. Cyber Trust Mark logo is deliberately not used. -->
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1200px;
+    height: 627px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, "PingFang TC", sans-serif;
+    background: #06141b;
+    color: #f8fafc;
+    overflow: hidden;
+  }
+  .card {
+    position: absolute;
+    top: 0; left: 0;
+    width: 1200px;
+    height: 627px;
+    background:
+      radial-gradient(circle at 12% 12%, rgba(13, 148, 136, 0.38) 0%, transparent 52%),
+      radial-gradient(circle at 90% 88%, rgba(56, 189, 248, 0.16) 0%, transparent 50%),
+      linear-gradient(135deg, #0b2f38 0%, #0a1c27 58%, #040d14 100%);
+  }
+  .top {
+    position: absolute;
+    top: 52px;
+    left: 64px;
+    display: flex;
+    gap: 14px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(45, 212, 191, 0.10);
+    border: 1px solid rgba(45, 212, 191, 0.5);
+    color: #5eead4;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 7px 15px;
+    border-radius: 999px;
+    text-transform: uppercase;
+  }
+  .badge.amber {
+    background: rgba(245, 158, 11, 0.10);
+    border-color: rgba(245, 158, 11, 0.45);
+    color: #fbbf24;
+  }
+  .dot {
+    width: 8px;
+    height: 8px;
+    background: #34d399;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #34d399;
+  }
+  .title-block {
+    position: absolute;
+    top: 128px;
+    left: 64px;
+    right: 64px;
+  }
+  h1 {
+    font-size: 76px;
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -2px;
+    background: linear-gradient(135deg, #ffffff 0%, #ccfbf1 50%, #2dd4bf 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .subtitle {
+    margin-top: 18px;
+    font-size: 23px;
+    color: #cbd5e1;
+    font-weight: 400;
+    line-height: 1.42;
+    max-width: 980px;
+  }
+  .subtitle strong { color: #f1f5f9; font-weight: 600; }
+  .stats {
+    position: absolute;
+    top: 402px;
+    left: 64px;
+    right: 64px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    padding: 18px 0;
+    border-top: 1px solid rgba(148, 163, 184, 0.22);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+  }
+  .num {
+    font-size: 40px;
+    font-weight: 800;
+    color: #5eead4;
+    line-height: 1;
+    letter-spacing: -1px;
+  }
+  .label {
+    margin-top: 7px;
+    font-size: 13px;
+    color: #94a3b8;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .footer {
+    position: absolute;
+    left: 64px;
+    right: 64px;
+    bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    color: #94a3b8;
+  }
+  .footer .repo { color: #e2e8f0; font-weight: 600; letter-spacing: 0.2px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top">
+    <span class="badge"><span class="dot"></span>Curated list</span>
+    <span class="badge amber">FCC · PS Docket No. 23-239</span>
+  </div>
+  <div class="title-block">
+    <h1>Awesome Cyber Trust Mark</h1>
+    <p class="subtitle">Public resources and plain-language guides on the <strong>U.S. Cyber Trust Mark</strong>, the FCC's voluntary cybersecurity label for consumer IoT products. What is final, what is proposed, and how manufacturers can prepare.</p>
+  </div>
+  <div class="stats">
+    <div><div class="num">Status</div><div class="label">Final vs proposed</div></div>
+    <div><div class="num">25</div><div class="label">FCC comments mapped</div></div>
+    <div><div class="num">Checklist</div><div class="label">Manufacturer readiness</div></div>
+    <div><div class="num">EN + 繁中</div><div class="label">FAQ and glossary</div></div>
+  </div>
+  <div class="footer">
+    <span class="repo">github.com/cra-compliance-lab/awesome-cyber-trust-mark</span>
+    <span>Independent list · not affiliated with the FCC</span>
+  </div>
+</div>
+</body>
+</html>
