@@ -16,7 +16,7 @@ This list does three things:
 
 *Last reviewed: 23 December 2026. Status notes on rules, administrators, laboratories and pending decisions reflect that date.*
 
-> **Disclaimer.** This is an independent list. It is not legal advice, and it is not affiliated with or endorsed by the FCC, the Lead Administrator or any Cybersecurity Label Administrator. The U.S. Cyber Trust Mark is a U.S. government certification mark; the FCC states that its logo may not be used without the FCC's prior express written consent, so the logo does not appear here. Documents of other parties (standards, recommendations, comments) are linked at their official source and are not hosted in this repository. Only FCC documents, which are U.S. government works, are mirrored in [`official-documents/`](official-documents/).
+> **Disclaimer.** This is an unofficial list. It is not legal advice, and it is not affiliated with or endorsed by the FCC, the Lead Administrator or any Cybersecurity Label Administrator. The U.S. Cyber Trust Mark is a U.S. government certification mark; the FCC states that its logo may not be used without the FCC's prior express written consent, so the logo does not appear here. Documents of other parties (standards, recommendations, comments) are linked at their official source and are not hosted in this repository. Only FCC documents, which are U.S. government works, are mirrored in [`official-documents/`](official-documents/).
 
 ---
 
@@ -32,7 +32,7 @@ This list does three things:
 | Sell from outside the United States | [FAQ: manufacturers outside the United States](docs/faq.md#manufacturers-outside-the-united-states) · [Participation from outside the United States](docs/program-status.md#participation-from-outside-the-united-states) |
 | See what manufacturers, laboratories and others told the FCC | [Comment map for DA 26-1162](docs/da-26-1162-comment-map.md) |
 | Read the rules and the FCC's decisions themselves | [Official FCC sources](#official-fcc-sources) · [Mirrored FCC documents](official-documents/) |
-| Tell the FCC your view before 2027-01-07 | [The public record](#the-public-record) |
+| Tell the FCC your view by 2027-01-07 | [The public record](#the-public-record) |
 | Compare with the EU Cyber Resilience Act and other schemes | [Related schemes](#related-schemes) |
 | Get quick answers | [FAQ](docs/faq.md) · [常見問題（繁體中文）](docs/faq.zh-Hant.md) |
 | Reuse the diagrams in a presentation | [Diagrams and images](assets/) |
@@ -42,7 +42,7 @@ This list does three things:
 
 - **U.S. Cyber Trust Mark (USCTM)** - The mark of the FCC's voluntary cybersecurity labeling program for wireless consumer IoT products.
 - **FCC IoT Label** - The label shown with a certified product: the Mark plus a QR code that leads to security information about the product.
-- **IoT product** - The device plus the components that are necessary to use it, such as a companion app and a cloud backend. The program looks at the whole product.
+- **IoT product** - The device plus the components that are necessary to use it beyond basic operational features, such as a companion app and a cloud backend. The program looks at the whole product.
 - **FCC** - The U.S. Federal Communications Commission, which owns the program and the Mark and writes its rules.
 - **Lead Administrator** - The body that coordinates the administrators, recommends requirements to the FCC and recognizes testing laboratories. Currently ioXt Alliance.
 - **CLA** - Cybersecurity Label Administrator: a body approved by the FCC that reviews applications and grants or denies use of the label.
@@ -97,7 +97,7 @@ More terms, with Traditional Chinese: [glossary](docs/glossary.md).
 | Accreditation bodies | **Done**: A2LA and ANAB | They will accredit CLAs and testing laboratories to the program scope | [DA 26-1029](https://docs.fcc.gov/public/attachments/DA-26-1029A1.pdf) |
 | Testing laboratories (CyberLABs, CLA-run and in-house laboratories) | **Pending**: none recognized | No test report can count toward certification yet | [FCC program page](https://www.fcc.gov/CyberTrustMark), 47 CFR 8.217 |
 | Technical requirements and test procedures | **Recommended**, not adopted | Use the recommendations for early gap analysis only | [DA 26-1162](https://docs.fcc.gov/public/attachments/DA-26-1162A1.pdf), para. 6 |
-| Details of label design, registry display, renewal, post-market surveillance and complaints | **Proposed** | The duties to renew and to accept surveillance are already in the rules; the period, the amount of testing and the procedures are proposed. Comments were due 2026-12-23; reply comments are due 2027-01-07 | [DA 26-1162](https://docs.fcc.gov/public/attachments/DA-26-1162A1.pdf), [91 FR 75463](https://www.federalregister.gov/d/2026-23812) |
+| Details of label design, registry display, renewal, post-market surveillance and complaints | **Proposed** | The duties to renew and to accept surveillance are already in the 2024 Order and the rules; the period, the amount of testing and the procedures are proposed. Comments were due 2026-12-23; reply comments are due 2027-01-07 | [DA 26-1162](https://docs.fcc.gov/public/attachments/DA-26-1162A1.pdf), [91 FR 75463](https://www.federalregister.gov/d/2026-23812) |
 | Product applications | **Pending** | The FCC says it will announce when applications can be filed | [FCC program page](https://www.fcc.gov/CyberTrustMark) |
 
 More detail, including the names of the administrators: [docs/program-status.md](docs/program-status.md).
@@ -113,7 +113,7 @@ Original material, written for this list. Each guide states the date it was last
 - [What the program covers: the official wording](docs/scope.md) - Covered and excluded products, and what counts as "the product", each statement backed by a quotation from the rules, the 2024 Order or the FCC program page.
 - [Program status and who is who](docs/program-status.md) - The administrators, the accreditation bodies, what each of them does, and what has to happen before the first label.
 - [Manufacturer readiness checklist](docs/manufacturer-readiness-checklist.md) - Is the product in scope, what the application requires today, what the recommended requirements cover, and what can be prepared now.
-- [Comment map for DA 26-1162](docs/da-26-1162-comment-map.md) - Who said what on renewal, surveillance, laboratories and the label in the comment round that closed on 2026-12-23, issue by issue, with a link to each summarized filing.
+- [Comment map for DA 26-1162](docs/da-26-1162-comment-map.md) - Who said what on renewal, surveillance, laboratories and the label in the round of comments that were due on 2026-12-23, issue by issue, with a link to each summarized filing.
 - [FAQ](docs/faq.md) - Short answers with sources. Also in Traditional Chinese: [常見問題](docs/faq.zh-Hant.md).
 - [Glossary, English and Traditional Chinese](docs/glossary.md) - The program's terms with the rule that defines each one.
 
@@ -135,7 +135,7 @@ Original material, written for this list. Each guide states the date it was last
 | 2026-04-13 | ioXt Alliance selected as the new Lead Administrator | [DA 26-354](https://docs.fcc.gov/public/attachments/DA-26-354A1.pdf) |
 | 2026-08-11 | Two more CLAs conditionally approved; CLA application window opened | [DA 26-834](https://docs.fcc.gov/public/attachments/DA-26-834A1.pdf) |
 | 2026-09-28 | A2LA and ANAB recognized as accreditation bodies | [DA 26-1029](https://docs.fcc.gov/public/attachments/DA-26-1029A1.pdf) |
-| 2026-10-27 | ioXt files its recommended technical requirements (National Label Profile 3.0); CTA files four supporting standards | [ECFS](https://www.fcc.gov/ecfs/search/search-filings/filing/26110083758), [ECFS](https://www.fcc.gov/ecfs/search/search-filings/filing/26110083770) |
+| 2026-10-26 | ioXt files its recommended technical requirements (National Label Profile 3.0); CTA files four supporting standards the next day | [ECFS](https://www.fcc.gov/ecfs/search/search-filings/filing/26110083758), [ECFS](https://www.fcc.gov/ecfs/search/search-filings/filing/26110083770) |
 | 2026-10-27 | FCC seeks comment on label design, renewal and post-market surveillance | [DA 26-1162](https://docs.fcc.gov/public/attachments/DA-26-1162A1.pdf) |
 | 2026-10-28 | Commissioner Olivia Trusty named to lead the rollout and implementation of the program | [FCC](https://www.fcc.gov/document/carr-announces-trusty-will-lead-us-cyber-trust-mark-program) |
 | 2026-11-23 | Proposal published in the Federal Register (91 FR 75463) | [Federal Register](https://www.federalregister.gov/d/2026-23812) |
@@ -184,7 +184,7 @@ The FCC has not adopted technical requirements or test procedures. DA 26-1162 sa
 
 - [NIST IR 8425, Profile of the IoT Core Baseline for Consumer IoT Products](https://csrc.nist.gov/pubs/ir/8425/final) - The baseline on which the program's requirements are built. *Free.*
 - [Lead Administrator recommendations of June 2025 (UL)](https://www.fcc.gov/ecfs/search/search-filings/filing/10616194651304) - Assessment framework, label standard, and renewal and surveillance requirements developed with a stakeholder committee. *Recommended.*
-- [National Label Profile 3.0 (ioXt, October 2026)](https://www.fcc.gov/ecfs/search/search-filings/filing/26110083758) - The current Lead Administrator's recommended requirements and test procedures for the device, the mobile application and the cloud backend. *Recommended.*
+- [National Label Profile 3.0 (ioXt, October 2026)](https://www.fcc.gov/ecfs/search/search-filings/filing/26110083758) - The current Lead Administrator's recommended requirements and test procedures for IoT products, their mobile applications and their cloud backends. *Recommended.*
 - [CTA-2120, CTA-2133, CTA-2138 and CTA-5500 (CTA, filed 2026-10-27)](https://www.fcc.gov/ecfs/search/search-filings/filing/26110083770) - Label design, test data format, deprecated technologies and connectivity protocol security. *Recommended; copyright of the Consumer Technology Association.*
 - [CTA-5500 online edition](https://cta-source.github.io/standards-cta-5500) - Cybersecurity for connectivity protocols, published by CTA. *Free.*
 - [Third Party Applications requirements (ioXt, 2026-11-30)](https://www.fcc.gov/ecfs/search/search-filings/filing/26110085625) - Supplement for products that run third-party applications, such as smart TVs. [Resubmitted with page numbers on 2026-12-07](https://www.fcc.gov/ecfs/search/search-filings/filing/26110086808). *Recommended.*
