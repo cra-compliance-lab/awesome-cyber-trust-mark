@@ -1,8 +1,8 @@
 # Comment map for DA 26-1162
 
-*Covers 25 of the 28 comments with documents that had been posted in PS Docket No. 23-239 by 2026-12-23, 13:00 U.S. Eastern Time. The other three are listed below as not yet read. Last checked: 2026-12-23.* Part of [Awesome Cyber Trust Mark](../README.md).
+*Covers 25 of the 28 comments with documents that had been posted in PS Docket No. 23-239 by 2026-12-23, 13:00 U.S. Eastern Time. The other three are listed below as not yet read.* Part of [Awesome Cyber Trust Mark](../README.md).
 
-On 2026-10-27 the FCC's Public Safety and Homeland Security Bureau asked for comment on label design, certification renewal and post-market surveillance for the U.S. Cyber Trust Mark ([Public Notice DA 26-1162](https://docs.fcc.gov/public/attachments/DA-26-1162A1.pdf)). Comments were due on 2026-12-23. Reply comments are due on **2027-01-07**.
+On 2026-10-27 the FCC's Public Safety and Homeland Security Bureau asked for comment on label design, certification renewal and post-market surveillance for the U.S. Cyber Trust Mark ([Public Notice DA 26-1162](https://docs.fcc.gov/public/attachments/DA-26-1162A1.pdf)). Comment deadline: 2026-12-23. Reply comment deadline: 2027-01-07.
 
 This page sorts the comments by issue, so that a reader can see who said what before reading the filings themselves.
 

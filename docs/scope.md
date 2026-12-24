@@ -1,6 +1,6 @@
 # What the program covers: the official wording
 
-*Last checked against the sources: 2026-12-23. The FCC program page was read on that day; it showed "Updated: Wednesday, November 25, 2026".* Part of [Awesome Cyber Trust Mark](../README.md).
+*Quotations from the FCC program page are from the version marked "Updated: Wednesday, November 25, 2026".* Part of [Awesome Cyber Trust Mark](../README.md). For what the list covers and what has changed, see the [update log](../UPDATES.md).
 
 This page backs every statement in the scope diagram with the words of the FCC. In each table the left column is the statement and the right column is the official text, quoted exactly. The last section is this list's own caution about what the wording does not settle.
 

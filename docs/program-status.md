@@ -1,6 +1,6 @@
 # Program status and who is who
 
-*Last checked against the sources: 2026-12-23.* Part of [Awesome Cyber Trust Mark](../README.md).
+Part of [Awesome Cyber Trust Mark](../README.md). For what the list covers and what has changed, see the [update log](../UPDATES.md).
 
 ![How the U.S. Cyber Trust Mark program works: who sets the rules, who makes it run, and the path of a product from the manufacturer through a testing laboratory and a label administrator to the consumer, with the state of each part.](../assets/how-it-works.png)
 
@@ -127,7 +127,7 @@ Every applicant, wherever it is located, must designate an agent in the United S
 
 ## What to watch next
 
-- **2027-01-07**: reply comments on DA 26-1162 are due.
+- **The Bureau's decision on DA 26-1162.** Comment deadline 2026-12-23; reply comment deadline 2027-01-07. No date is announced for the decision.
 - **The technical requirements notice.** The Bureau has two sets of recommendations before it (June 2025 and October 2026) and has said it will seek comment in a later public notice.
 - **Final rules** on label design, renewal and post-market surveillance.
 - **The first accreditations and recognitions** of CLAs and CyberLABs, which can only follow the adopted technical requirements.

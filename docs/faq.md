@@ -1,6 +1,6 @@
 # FAQ
 
-*Last checked against the sources: 2026-12-23.* Part of [Awesome Cyber Trust Mark](../README.md). Traditional Chinese version: [常見問題](faq.zh-Hant.md).
+Part of [Awesome Cyber Trust Mark](../README.md). Traditional Chinese version: [常見問題](faq.zh-Hant.md). For what the list covers and what has changed, see the [update log](../UPDATES.md).
 
 Short answers for manufacturers, with sources. "FCC program page" means <https://www.fcc.gov/CyberTrustMark>. Rule numbers refer to [47 CFR Part 8, Subpart B](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-8/subpart-B). "FCC 24-26" is the 2024 Report and Order that created the program.
 
@@ -16,9 +16,9 @@ It is the mark of a voluntary cybersecurity labeling program for wireless consum
 
 No. The program is voluntary. A company that takes part must follow the program's rules. *Source: FCC program page.*
 
-### Can a product get the Mark today?
+### Can a product get the Mark yet?
 
-No. As of 2026-12-23 the FCC has not adopted the technical requirements, no testing laboratory has been recognized, and the FCC has not opened applications. The FCC says it will announce when applications can be filed. *Source: FCC program page. See [program status](program-status.md).*
+No. The FCC has not adopted the technical requirements, no testing laboratory has been recognized, and the FCC has not opened applications. The FCC says it will announce when applications can be filed. *Source: FCC program page. See [program status](program-status.md).*
 
 ### Which products are covered?
 
@@ -44,7 +44,7 @@ They are separate. Equipment authorization is mandatory for radio equipment and 
 
 ### Who tests and who certifies?
 
-An accredited laboratory that the Lead Administrator has recognized tests the product. The 2024 Order allows three kinds: a third-party laboratory called a CyberLAB, a laboratory run by a label administrator, or the manufacturer's own in-house laboratory. A Cybersecurity Label Administrator (CLA) then reviews the application and grants or denies use of the label. The Lead Administrator, currently ioXt Alliance, coordinates the CLAs, recommends requirements to the FCC and recognizes the laboratories. *Source: FCC 24-26, paras. 55, 72 and 81; 47 CFR 8.217, 8.220 and 8.221.*
+An accredited laboratory that the Lead Administrator has recognized tests the product. The 2024 Order allows three kinds: a third-party laboratory called a CyberLAB, a laboratory run by a label administrator, or the manufacturer's own in-house laboratory. A Cybersecurity Label Administrator (CLA) then reviews the application and grants or denies use of the label. The Lead Administrator, ioXt Alliance since April 2026, coordinates the CLAs, recommends requirements to the FCC and recognizes the laboratories. *Source: FCC 24-26, paras. 55, 72 and 81; 47 CFR 8.217, 8.220 and 8.221.*
 
 ### Who are the CLAs?
 
@@ -74,7 +74,7 @@ The FCC states that entities may apply to be a recognized CyberLAB as long as th
 
 ### Can a CLA be located outside the United States?
 
-Not at present. The FCC says it will set qualification criteria for CLAs outside the United States once international agreements or other prerequisites are in place. *Source: FCC program page.*
+Not yet. The FCC says it will set qualification criteria for CLAs outside the United States once international agreements or other prerequisites are in place. *Source: FCC program page.*
 
 ## Requirements and testing
 
@@ -106,7 +106,7 @@ Under the rules in force, a grant stays effective until it is set aside, revoked
 
 ### What happens after certification?
 
-The grantee stays responsible for compliance and must keep design, change and test records. The 2024 Order already requires renewal, and the rules already require CLAs to carry out post-market surveillance. The FCC has now proposed the details: renewal every three years with new testing, a duty to notify the CLA of changes, and a surveillance sample of at least three percent of the products each CLA certified or renewed in the prior year. *Source: 47 CFR 8.207, 8.215 and 8.220(g); FCC 24-26, para. 122; DA 26-1162 (proposed).*
+The grantee stays responsible for compliance and must keep design, change and test records. The 2024 Order already requires renewal, and the rules already require CLAs to carry out post-market surveillance. In October 2026 the FCC proposed the details: renewal every three years with new testing, a duty to notify the CLA of changes, and a surveillance sample of at least three percent of the products each CLA certified or renewed in the prior year. *Source: 47 CFR 8.207, 8.215 and 8.220(g); FCC 24-26, para. 122; DA 26-1162 (proposed).*
 
 ### May a company use the logo or say that a product is "ready"?
 
@@ -114,12 +114,12 @@ The Mark may be used only after an application has been granted, and the FCC sta
 
 ## Following the proceeding
 
-![Timeline of the U.S. Cyber Trust Mark and the steps that remain before the first label.](../assets/timeline.png)
+![Timeline of the U.S. Cyber Trust Mark: the dated steps on the record, and the five steps before the first label that have no date yet.](../assets/timeline.png)
 
 ### How can a company give its view to the FCC?
 
-Through the FCC's Electronic Comment Filing System, in PS Docket No. 23-239. Reply comments on the label, renewal and surveillance proposals are due on 2027-01-07. Filing is free and does not need an account. Everything filed is public. *Source: DA 26-1265; [ECFS filing form](https://www.fcc.gov/ecfs/filings/standard).*
+Through the FCC's Electronic Comment Filing System, in PS Docket No. 23-239. Deadlines for the label, renewal and surveillance proposals: comments 2026-12-23, reply comments 2027-01-07. Filing is free and does not need an account. Everything filed is public. *Source: DA 26-1265; [ECFS filing form](https://www.fcc.gov/ecfs/filings/standard).*
 
 ### Where can changes be followed?
 
-On the FCC program page, in the docket, and in this repository's [status table](../README.md#where-the-program-stands).
+On the FCC program page, in the docket, and in this repository's [status table](../README.md#where-the-program-stands) and [update log](../UPDATES.md).

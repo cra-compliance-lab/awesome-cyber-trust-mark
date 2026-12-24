@@ -1,6 +1,6 @@
 # Glossary, English and Traditional Chinese
 
-*Last checked against the sources: 2026-12-23.* Part of [Awesome Cyber Trust Mark](../README.md).
+Part of [Awesome Cyber Trust Mark](../README.md). For what the list covers and what has changed, see the [update log](../UPDATES.md).
 
 The program's terms, with a Traditional Chinese rendering and the place where each term is defined or used. The Chinese terms are this list's own working translations, chosen to match usage in Taiwan. They are not official. Rule numbers refer to [47 CFR Part 8, Subpart B](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-8/subpart-B).
 
@@ -45,7 +45,7 @@ Three words are easy to confuse:
 | Cybersecurity Label Administrator (CLA) | 網路安全標籤管理機構（簡稱標籤管理機構） | An accredited third party authorized by the FCC to certify products and manage the program day to day | 47 CFR 8.203(c), 8.220 |
 | CyberLAB (Cybersecurity Testing Laboratory) | 網路安全測試實驗室 | An accredited and recognized third-party laboratory that tests products against the program requirements | 47 CFR 8.203(d), 8.217 |
 | In-house testing lab | 廠內實驗室 | A manufacturer's own laboratory. The 2024 Order allows it for certification testing if it is accredited and recognized and meets the same standards as a CyberLAB | FCC 24-26, para. 72 |
-| Accreditation body | 認證機構 | A body recognized by the FCC to accredit CLAs and CyberLABs; currently A2LA and ANAB | 47 CFR 8.218; DA 26-1029 |
+| Accreditation body | 認證機構 | A body recognized by the FCC to accredit CLAs and CyberLABs; A2LA and ANAB since September 2026 | 47 CFR 8.218; DA 26-1029 |
 | Applicant | 申請人 | The party that applies to a CLA for authorization to use the label | 47 CFR 8.208 |
 | Grantee | 獲證者 | An applicant whose product has been granted authorization; the responsible party for continued compliance | 47 CFR 8.207 |
 | Agent for service of process | 送達代收人 | A person in the United States designated by the applicant to accept legal documents | 47 CFR 8.208(i) |

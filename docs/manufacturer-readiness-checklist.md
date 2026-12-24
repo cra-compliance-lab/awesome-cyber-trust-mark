@@ -1,12 +1,12 @@
 # Manufacturer readiness checklist
 
-*Last checked against the sources: 2026-12-23.* Part of [Awesome Cyber Trust Mark](../README.md).
+Part of [Awesome Cyber Trust Mark](../README.md). For what the list covers and what has changed, see the [update log](../UPDATES.md).
 
 The U.S. Cyber Trust Mark program is not open for applications yet. A manufacturer can still prepare, because the scope, the application duties and the registry content are already in the rules, and the recommendations filed with the FCC give an early view of what a test may look at.
 
 Each item below is marked with its status:
 
-- **Rule**: in force today (47 CFR Part 8, Subpart B).
+- **Rule**: in force (47 CFR Part 8, Subpart B).
 - **Proposed**: in Public Notice DA 26-1162, not final.
 - **Recommended**: in the Lead Administrator's National Label Profile 3.0, not adopted by the FCC.
 
@@ -30,7 +30,7 @@ This checklist is a preparation aid. It does not replace the rules or the requir
 - [ ] The device connects to the internet, can intentionally emit radiofrequency energy, has at least one sensor or actuator, and has at least one network interface such as Wi-Fi or Bluetooth.
 - [ ] It is not a medical device regulated by the U.S. Food and Drug Administration.
 - [ ] It is not a motor vehicle or motor vehicle equipment regulated by the National Highway Traffic Safety Administration.
-- [ ] It is not a wired-only device, a personal computer, a smartphone or a router. The 2024 Order and the FCC program page exclude these for now.
+- [ ] It is not a wired-only device, a personal computer, a smartphone or a router. The 2024 Order and the FCC program page leave these outside the program's initial scope.
 - [ ] Neither the product nor its producer falls under the exclusions in 47 CFR 8.204:
   - equipment on the FCC Covered List;
   - products made by an entity on the Covered List, the Department of Commerce Entity List or the Department of Defense list of Chinese military companies, or by its affiliates or subsidiaries;
@@ -163,5 +163,5 @@ Each step names its basis: a rule in force, a requirement of the recommended Nat
 
 - Do not print the Mark on a product, package or web page. It may be used only after a CLA has granted authorization (47 CFR 8.209(c)).
 - Do not describe a product as certified, approved or "Cyber Trust Mark ready" in a way that could mislead. The rules prohibit deceptive or misleading references to the label and the Mark in advertising (47 CFR 8.213(b)).
-- Do not treat a test done today as a certification test. No laboratory has been recognized yet, and the Lead Administrator's recommended requirements for CyberLABs say that testing done before recognition may not be presented as usable for certification.
+- Do not treat a test done before a laboratory is recognized as a certification test. No laboratory has been recognized yet, and the Lead Administrator's recommended requirements for CyberLABs say that testing done before recognition may not be presented as usable for certification.
 - Do not plan a launch date around the Mark. The FCC has not announced when applications will open, and fees and test durations are not known.
