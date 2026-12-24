@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Check that the list agrees with itself and that nothing in it depends on today's date.
+"""A safety net for updates. It finds some mistakes; it does not prove that the list is right.
 
     python3 tools/check_consistency.py
 
-1. Facts.  Every text listed in tools/facts.json is present in its file, and no retired text is left.
-2. Time.   No page or image source uses wording that goes out of date by itself ("as of", "currently", ...).
+1. Facts.  Every text listed in tools/facts.json is present in the file named for it, and no text listed
+           as retired is left in a page or an image source. Other ways of saying the same thing are not found.
+2. Time.   No page or image source uses one of a fixed list of time-bound words ("as of", "currently", ...).
+           A sentence can depend on the date without using any of them.
 3. Links.  Every relative link and every anchor resolves.
-4. Style.  References are written as "Section 8.217" or "47 CFR 8.217", without the section sign.
+4. Style.  The section sign is not used.
 
 The exit status is 1 if anything is found. See MAINTAINING.md.
 """
@@ -23,9 +25,12 @@ TIME_WORDS = [
     r"\bas of\b", r"\blast (checked|reviewed|verified)\b", r"\bstatus checked\b", r"\byou are here\b",
     r"\bcurrently\b", r"\btoday\b", r"\bat present\b", r"\bfor now\b", r"\bso far\b", r"\bupcoming\b",
     r"\bnext deadline\b", r"\b(are|is|will be) due\b", r"\bthis (week|month|year)\b", r"\brecently\b",
-    r"\bat the time of writing\b",
-    "截至", "目前", "現在", "今天", "最近", "即將", "下一個期限",
+    r"\bat the time of writing\b", r"\bopen for comment\b", r"\bcan still be\b", r"\bnot yet (read|summarized)\b",
+    r"\b(next|last|past) (week|month|year)\b", r"\barrives? before\b",
+    "截至", "目前", "現在", "今天", "最近", "即將", "下一個期限", "還沒到", "下個月", "上個月", "本月", "今年", "明年", "去年",
 ]
+# Pages that record history: a retired text may stay in them.
+HISTORY = ("UPDATES.md", "MAINTAINING.md")
 # Places where such a word is meant: quotations from the FCC, and the pages that state this very rule.
 # (file, text that the line must contain) or (file, None) for a whole file.
 TIME_ALLOWED = [
@@ -63,7 +68,7 @@ def check_facts(problems):
                 problems.append("facts: %s: %s does not say: %s" % (fact["id"], item["file"], item["text"]))
         for old in fact.get("retired", []):
             for rel, text in pages.items():
-                if old in text:
+                if rel not in HISTORY and old in text:
                     problems.append("facts: %s: %s still says the retired wording: %s" % (fact["id"], rel, old))
 
 
@@ -127,7 +132,7 @@ def check_style(problems):
     for rel in text_files():
         count = read(rel).count(SECTION_SIGN)
         if count:
-            problems.append("style: %s uses the section sign %d time(s); write \"Section\" or \"47 CFR\"" % (rel, count))
+            problems.append("style: %s uses the section sign %d time(s); write \"Section\" or \"47 CFR\" instead" % (rel, count))
 
 
 def main():
@@ -138,7 +143,7 @@ def main():
     check_style(problems)
     for problem in problems:
         print(problem)
-    print("%d problem(s) found." % len(problems) if problems else "Nothing found: facts, time wording, links and style are in order.")
+    print("%d problem(s) found." % len(problems) if problems else "Nothing found by these four checks. They are a safety net: read the changed text as well.")
     sys.exit(1 if problems else 0)
 
 
