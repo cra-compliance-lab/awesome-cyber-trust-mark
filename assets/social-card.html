@@ -3,145 +3,110 @@
 <head>
 <meta charset="UTF-8">
 <title>Awesome Cyber Trust Mark: social card</title>
-<!-- Source of assets/social-card.png (1200 x 627). The U.S. Cyber Trust Mark logo is deliberately not used. -->
+<!--
+  Source of assets/social-card.png (1280 x 640, the size GitHub recommends for a repository's social preview).
+  A facts label on a shipping carton. The FCC's notice DA 26-1162 uses the term "cyber nutrition label"
+  for the information behind the QR code; the label here borrows that idea.
+  The card carries no dates and no status that can go out of date: the rows are the status words this list uses.
+  The U.S. Cyber Trust Mark logo and the FCC seal are deliberately not used.
+-->
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body {
-    width: 1200px;
-    height: 627px;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, "PingFang TC", sans-serif;
-    background: #06141b;
-    color: #f8fafc;
-    overflow: hidden;
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body {
+    position: relative;
+    background: #c6a377;
+    color: #111;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
   }
-  .card {
+  /* carton fibres and speckle */
+  .fibre, .speck { position: absolute; top: 0; left: 0; width: 1280px; height: 640px; mix-blend-mode: multiply; }
+  .fibre {
+    opacity: .55;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='320'><filter id='f' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='0.009 0.42' numOctaves='3' seed='11' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.36  0 0 0 0 0.24  0 0 0 0 0.10  0 0 0 0.75 -0.12'/></filter><rect width='640' height='320' filter='url(%23f)'/></svg>");
+  }
+  .speck {
+    opacity: .5;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><filter id='s' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='4' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.30  0 0 0 0 0.20  0 0 0 0 0.08  0 0 0 1.5 -0.72'/></filter><rect width='320' height='320' filter='url(%23s)'/></svg>");
+  }
+
+  /* printed straight on the carton */
+  .print { position: absolute; left: 68px; top: 58px; width: 520px; color: #23170b; mix-blend-mode: multiply; opacity: .93; }
+  .print h1 { font-family: "HelveticaNeue-CondensedBlack", "Helvetica Neue", sans-serif; font-weight: 900; font-size: 90px; line-height: .92; letter-spacing: .5px; text-transform: uppercase; white-space: nowrap; }
+  .print .about { font-size: 25.5px; line-height: 1.3; font-weight: 500; margin-top: 24px; letter-spacing: -.15px; max-width: 500px; }
+  .repo { position: absolute; left: 68px; bottom: 52px; color: #23170b; mix-blend-mode: multiply; opacity: .93; display: flex; align-items: flex-end; gap: 22px; }
+  .repo .name { font-weight: 700; font-size: 19px; line-height: 1.2; letter-spacing: -.1px; white-space: nowrap; }
+  .repo .fine { font-size: 16px; line-height: 1.3; margin-top: 5px; white-space: nowrap; }
+  .up { flex: none; width: 58px; height: 66px; border: 4px solid #23170b; display: flex; justify-content: center; align-items: flex-end; gap: 8px; position: relative; }
+  .up::after { content: ""; position: absolute; left: 8px; right: 8px; bottom: 6px; height: 4px; background: #23170b; }
+  .up i { display: block; width: 6px; height: 28px; background: #23170b; position: relative; margin-bottom: 14px; }
+  .up i::before { content: ""; position: absolute; left: 50%; top: -13px; margin-left: -10px; border-left: 10px solid transparent; border-right: 10px solid transparent; border-bottom: 16px solid #23170b; }
+
+  /* the label; it runs off the bottom edge on purpose */
+  .sticker {
     position: absolute;
-    top: 0; left: 0;
-    width: 1200px;
-    height: 627px;
-    background:
-      radial-gradient(circle at 12% 12%, rgba(13, 148, 136, 0.38) 0%, transparent 52%),
-      radial-gradient(circle at 90% 88%, rgba(56, 189, 248, 0.16) 0%, transparent 50%),
-      linear-gradient(135deg, #0b2f38 0%, #0a1c27 58%, #040d14 100%);
+    left: 618px; top: 52px;
+    width: 606px;
+    padding: 15px 15px 15px;
+    background: #fffdf8;
+    border-radius: 3px;
+    transform: rotate(-1.1deg);
+    transform-origin: 50% 30%;
+    box-shadow: 0 1px 0 rgba(40, 25, 5, .35), 0 9px 16px -7px rgba(60, 38, 8, .45);
   }
-  .top {
-    position: absolute;
-    top: 52px;
-    left: 64px;
-    display: flex;
-    gap: 14px;
-  }
-  .badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: rgba(45, 212, 191, 0.10);
-    border: 1px solid rgba(45, 212, 191, 0.5);
-    color: #5eead4;
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 1px;
-    padding: 7px 15px;
-    border-radius: 999px;
-    text-transform: uppercase;
-  }
-  .badge.amber {
-    background: rgba(245, 158, 11, 0.10);
-    border-color: rgba(245, 158, 11, 0.45);
-    color: #fbbf24;
-  }
-  .dot {
-    width: 8px;
-    height: 8px;
-    background: #34d399;
-    border-radius: 50%;
-    box-shadow: 0 0 10px #34d399;
-  }
-  .title-block {
-    position: absolute;
-    top: 128px;
-    left: 64px;
-    right: 64px;
-  }
-  h1 {
-    font-size: 76px;
-    font-weight: 800;
-    line-height: 1.02;
-    letter-spacing: -2px;
-    background: linear-gradient(135deg, #ffffff 0%, #ccfbf1 50%, #2dd4bf 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-  .subtitle {
-    margin-top: 18px;
-    font-size: 23px;
-    color: #cbd5e1;
-    font-weight: 400;
-    line-height: 1.42;
-    max-width: 980px;
-  }
-  .subtitle strong { color: #f1f5f9; font-weight: 600; }
-  .stats {
-    position: absolute;
-    top: 402px;
-    left: 64px;
-    right: 64px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 24px;
-    padding: 18px 0;
-    border-top: 1px solid rgba(148, 163, 184, 0.22);
-    border-bottom: 1px solid rgba(148, 163, 184, 0.22);
-  }
-  .num {
-    font-size: 40px;
-    font-weight: 800;
-    color: #5eead4;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-  .label {
-    margin-top: 7px;
-    font-size: 13px;
-    color: #94a3b8;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-  }
-  .footer {
-    position: absolute;
-    left: 64px;
-    right: 64px;
-    bottom: 40px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 16px;
-    color: #94a3b8;
-  }
-  .footer .repo { color: #e2e8f0; font-weight: 600; letter-spacing: 0.2px; }
+  .facts { border: 3px solid #111; padding: 1px 13px 12px; }
+  .facts h2 { font-family: "Arial Black", "Helvetica Neue", sans-serif; font-weight: 900; font-size: 71px; line-height: 1.16; letter-spacing: -2.1px; margin-left: -3px; white-space: nowrap; }
+  .hair { height: 2px; background: #111; }
+  .name { font-weight: 700; font-size: 32px; line-height: 1.12; letter-spacing: -.4px; margin-top: 6px; }
+  .what { font-size: 18px; line-height: 1.25; margin: 3px 0 2px; white-space: nowrap; letter-spacing: -.2px; }
+  .bar-thick { height: 11px; background: #111; margin: 6px 0 5px; }
+  .bar-med { height: 6px; background: #111; margin: 3px 0 0; }
+  .lead { font-weight: 700; font-size: 17px; line-height: 1.2; }
+  .hero { display: flex; justify-content: space-between; align-items: flex-end; padding: 1px 0 4px; }
+  .hero .k { font-family: "Arial Black", sans-serif; font-size: 31px; line-height: 1.04; letter-spacing: -.7px; padding-bottom: 4px; }
+  .hero .v { font-family: "Arial Black", sans-serif; font-size: 68px; line-height: .92; letter-spacing: -2px; white-space: nowrap; }
+  .col { text-align: right; font-weight: 700; font-size: 16.5px; line-height: 1.2; padding: 4px 0 4px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; border-top: 2px solid #111; padding: 4px 0 3px; font-size: 22.5px; line-height: 1.2; letter-spacing: -.15px; white-space: nowrap; }
+  .row b { font-weight: 700; }
+  .row .v { font-weight: 700; padding-left: 12px; }
 </style>
 </head>
 <body>
-<div class="card">
-  <div class="top">
-    <span class="badge"><span class="dot"></span>Curated list</span>
-    <span class="badge amber">FCC · PS Docket No. 23-239</span>
+<div class="fibre"></div>
+<div class="speck"></div>
+
+<div class="print">
+  <h1>Awesome<br>Cyber Trust<br>Mark</h1>
+  <p class="about">Public resources and plain-language guides on the FCC&rsquo;s cybersecurity label for consumer IoT, for manufacturers.</p>
+</div>
+<div class="repo">
+  <div class="up"><i></i><i></i></div>
+  <div>
+    <div class="name">cra-compliance-lab / awesome-cyber-trust-mark</div>
+    <div class="fine">Unofficial list. Not affiliated with or endorsed by the FCC.</div>
   </div>
-  <div class="title-block">
-    <h1>Awesome Cyber Trust Mark</h1>
-    <p class="subtitle">Public resources and plain-language guides on the <strong>U.S. Cyber Trust Mark</strong>, the FCC's voluntary cybersecurity label for consumer IoT products. What is final, what is proposed, and how manufacturers can prepare.</p>
-  </div>
-  <div class="stats">
-    <div><div class="num">Status</div><div class="label">Final vs proposed</div></div>
-    <div><div class="num">25</div><div class="label">FCC comments mapped</div></div>
-    <div><div class="num">Checklist</div><div class="label">Manufacturer readiness</div></div>
-    <div><div class="num">EN + 繁中</div><div class="label">FAQ and glossary</div></div>
-  </div>
-  <div class="footer">
-    <span class="repo">github.com/cra-compliance-lab/awesome-cyber-trust-mark</span>
-    <span>Independent list · not affiliated with the FCC</span>
+</div>
+
+<div class="sticker">
+  <div class="facts">
+    <h2>Program Facts</h2>
+    <div class="hair"></div>
+    <div class="name">U.S. Cyber Trust Mark</div>
+    <div class="what">The FCC&rsquo;s voluntary cybersecurity label for wireless consumer IoT</div>
+    <div class="bar-thick"></div>
+    <div class="lead">A free list for manufacturers</div>
+    <div class="hero">
+      <div class="k">Primary<br>sources</div>
+      <div class="v">Linked</div>
+    </div>
+    <div class="bar-med"></div>
+    <div class="col">What each status word means</div>
+    <div class="row"><span><b>Final</b></span><span class="v">In force</span></div>
+    <div class="row"><span><b>Proposed</b></span><span class="v">Open for comment</span></div>
+    <div class="row"><span><b>Recommended</b></span><span class="v">Not adopted</span></div>
+    <div class="row"><span><b>Pending</b></span><span class="v">No decision yet</span></div>
+    <div class="bar-thick" style="margin:0"></div>
   </div>
 </div>
 </body>

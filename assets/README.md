@@ -7,11 +7,11 @@ Explanatory diagrams for [Awesome Cyber Trust Mark](../README.md). They are lice
 | `how-it-works.png` | Who does what in the program, the path of a product, and the state of each part | `how-it-works.zh-Hant.png` |
 | `timeline.png` | What has happened since 2023 and what still has to happen before the first label | `timeline.zh-Hant.png` |
 | `what-is-certified.png` | What the program covers: what counts as the "IoT product", examples of covered products, what is outside the product, and what is not covered. Every statement is backed by an official quotation in [`docs/scope.md`](../docs/scope.md) | `what-is-certified.zh-Hant.png` |
-| `social-card.png` | Preview image for links to this repository (1200 x 627) | |
+| `social-card.png` | Preview image for links to this repository (1280 x 640), drawn as a facts label. It shows the status words this list uses, not the status itself, so it carries no date | |
 
 ## Rules for these images
 
-- **Every image carries the date it describes.** The program changes; an image without a date becomes wrong without anyone noticing. When a fact changes, update the image and its date.
+- **No image says what day it is.** A diagram shows dated events and, in its footer, the latest FCC action it covers. It is redrawn when the program changes, not when time passes. The reasoning is in [MAINTAINING.md](../MAINTAINING.md).
 - **State is shown with an icon and a word**, never with colour alone: a check mark for final or done, an exclamation mark for proposed or conditional, an empty ring for pending.
 - **The U.S. Cyber Trust Mark logo is not used.** The FCC states that the logo may not be used without its prior express written consent.
 - **The text in an image is also in the pages.** Each image has alternative text where it is embedded, and the same facts appear as text or as a table nearby.
@@ -20,12 +20,12 @@ Explanatory diagrams for [Awesome Cyber Trust Mark](../README.md). They are lice
 
 The sources are plain HTML files in [`src/`](src/) that share one style sheet, `src/diagram.css`. Each file is rendered to a PNG at twice its nominal width of 1200 pixels, and the empty space below the content is trimmed.
 
-One way to render a file, with a Chromium-based browser:
+To render all images, with a Chromium-based browser and the Pillow package installed:
 
 ```
-chrome --headless --hide-scrollbars --window-size=1200,2200 \
-       --force-device-scale-factor=2 \
-       --screenshot=how-it-works.png src/how-it-works.html
+python3 tools/render_images.py
 ```
 
-To change an image, edit the HTML file, render it again, and check the result by eye for overflowing or overlapping text.
+To change an image, edit the HTML file, render it again, and check the result by eye for overflowing or overlapping text. The coverage line in the footer of every diagram is written once, at the top of `src/diagram.css`.
+
+The preview card has its own source, `social-card.html` in this folder. It is rendered at 1280 x 640 without scaling, the size GitHub recommends for a repository's social preview.
