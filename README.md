@@ -4,7 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Updated when the FCC acts](https://img.shields.io/badge/updated-when%20the%20FCC%20acts-blue.svg)](UPDATES.md)
+[![Updates: by event, not by date](https://img.shields.io/badge/updates-by%20event%2C%20not%20by%20date-blue.svg)](UPDATES.md)
 
 The Federal Communications Commission (FCC) adopted the framework rules of the program in March 2024 (47 CFR Part 8, Subpart B). The program is still being built. **No product can carry the Mark yet**: the technical requirements have not been adopted, no testing laboratory has been recognized, and the detailed rules on label design, renewal and post-market surveillance are still proposals.
 
@@ -14,7 +14,7 @@ This list does three things:
 2. It links its statements to primary sources and gives the date of each event.
 3. It is written with manufacturers outside the United States in mind, especially in Asia.
 
-*Covers FCC actions up to [DA 26-1265](https://docs.fcc.gov/public/attachments/DA-26-1265A1.pdf) and Lead Administrator filings up to 2026-12-07. The list is updated when the FCC or the Lead Administrator acts, not on a calendar: see the [update log](UPDATES.md).*
+*Covers FCC actions up to [DA 26-1265](https://docs.fcc.gov/public/attachments/DA-26-1265A1.pdf) and Lead Administrator filings up to 2026-12-07. The list is meant to be updated when the FCC or the Lead Administrator acts, not on a calendar: see the [update log](UPDATES.md). If it has fallen behind, please open an issue.*
 
 > **Disclaimer.** This is an unofficial list. It is not legal advice, and it is not affiliated with or endorsed by the FCC, the Lead Administrator or any Cybersecurity Label Administrator. The U.S. Cyber Trust Mark is a U.S. government certification mark; the FCC states that its logo may not be used without the FCC's prior express written consent, so the logo does not appear here. Documents of other parties (standards, recommendations, comments) are linked at their official source and are not hosted in this repository. Only FCC documents, which are U.S. government works, are mirrored in [`official-documents/`](official-documents/).
 
@@ -85,7 +85,7 @@ Status words used in this repository:
 
 - **Final**: in force.
 - **Done**: a decision has been taken.
-- **Proposed**: an FCC proposal that is open for comment.
+- **Proposed**: put forward by the FCC for comment, not final.
 - **Recommended**: submitted to the FCC by an administrator or a standards body, not adopted.
 - **Pending**: not started, or no decision yet.
 
@@ -121,7 +121,7 @@ Original material, written for this list and updated together with it.
 
 ## Timeline
 
-![Timeline of the U.S. Cyber Trust Mark. On the record: the dated steps from the 2023 proposal to the reply comment deadline of 7 January 2027. Not yet scheduled: the five steps that remain before the first label, which are comment on the technical requirements, their adoption, accreditation, recognition, and the opening of product applications.](assets/timeline.png)
+![Timeline of the U.S. Cyber Trust Mark. On the record: the dated steps from the 2023 proposal to the reply comment deadline of 7 January 2027. Not yet scheduled: the steps before the first label, which are comment on the technical requirements, their adoption, accreditation, recognition, and the opening of product applications.](assets/timeline.png)
 
 | Date | Event | Source |
 |---|---|---|
@@ -138,6 +138,7 @@ Original material, written for this list and updated together with it.
 | 2026-10-26 | ioXt files its recommended technical requirements (National Label Profile 3.0); CTA files four supporting standards the next day | [ECFS](https://www.fcc.gov/ecfs/search/search-filings/filing/26110083758), [ECFS](https://www.fcc.gov/ecfs/search/search-filings/filing/26110083770) |
 | 2026-10-27 | FCC seeks comment on label design, renewal and post-market surveillance | [DA 26-1162](https://docs.fcc.gov/public/attachments/DA-26-1162A1.pdf) |
 | 2026-10-28 | Commissioner Olivia Trusty named to lead the rollout and implementation of the program | [FCC](https://www.fcc.gov/document/carr-announces-trusty-will-lead-us-cyber-trust-mark-program) |
+| 2026-11-02 | ioXt reports that it urged the FCC to publish the technical standards in early January 2027 (ex parte letter on a meeting of 2026-10-29) | [ECFS](https://www.fcc.gov/ecfs/search/search-filings/filing/26110084000) |
 | 2026-11-23 | Proposal published in the Federal Register (91 FR 75463) | [Federal Register](https://www.federalregister.gov/d/2026-23812) |
 | 2026-11-30 | ioXt files recommended requirements for CyberLABs and for third-party applications | [ECFS](https://www.fcc.gov/ecfs/search/search-filings/filing/26110085625) |
 | 2026-12-23 | Comment deadline | [DA 26-1265](https://docs.fcc.gov/public/attachments/DA-26-1265A1.pdf) |
@@ -184,7 +185,7 @@ The FCC has not adopted technical requirements or test procedures. DA 26-1162 sa
 
 - [NIST IR 8425, Profile of the IoT Core Baseline for Consumer IoT Products](https://csrc.nist.gov/pubs/ir/8425/final) - The baseline on which the program's requirements are built. *Free.*
 - [Lead Administrator recommendations of June 2025 (UL)](https://www.fcc.gov/ecfs/search/search-filings/filing/10616194651304) - Assessment framework, label standard, and renewal and surveillance requirements developed with a stakeholder committee. *Recommended.*
-- [National Label Profile 3.0 (ioXt, October 2026)](https://www.fcc.gov/ecfs/search/search-filings/filing/26110083758) - The current Lead Administrator's recommended requirements and test procedures for IoT products, their mobile applications and their cloud backends. *Recommended.*
+- [National Label Profile 3.0 (ioXt, October 2026)](https://www.fcc.gov/ecfs/search/search-filings/filing/26110083758) - The recommended requirements and test procedures that ioXt filed as Lead Administrator, for IoT products, their mobile applications and their cloud backends. *Recommended.*
 - [CTA-2120, CTA-2133, CTA-2138 and CTA-5500 (CTA, filed 2026-10-27)](https://www.fcc.gov/ecfs/search/search-filings/filing/26110083770) - Label design, test data format, deprecated technologies and connectivity protocol security. *Recommended; copyright of the Consumer Technology Association.*
 - [CTA-5500 online edition](https://cta-source.github.io/standards-cta-5500) - Cybersecurity for connectivity protocols, published by CTA. *Free.*
 - [Third Party Applications requirements (ioXt, 2026-11-30)](https://www.fcc.gov/ecfs/search/search-filings/filing/26110085625) - Supplement for products that run third-party applications, such as smart TVs. [Resubmitted with page numbers on 2026-12-07](https://www.fcc.gov/ecfs/search/search-filings/filing/26110086808). *Recommended.*
@@ -226,7 +227,7 @@ Many manufacturers sell the same product in several markets. These are the schem
 
 Corrections matter more than additions. If a statement here is wrong or out of date, please open an issue with the source. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Every change is listed in the [update log](UPDATES.md). How the list is kept current, and how the images are redrawn, is described in [MAINTAINING.md](MAINTAINING.md).
+Updates are listed in the [update log](UPDATES.md). How the list is kept current, and how the images are redrawn, is described in [MAINTAINING.md](MAINTAINING.md).
 
 ---
 
