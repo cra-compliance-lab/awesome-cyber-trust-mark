@@ -19,7 +19,7 @@
   --accent: #0f766e;        /* brand teal, same family as the social card */
   --accent-soft: #e6f4f2;
   --good: #0aac23;          /* final or done */
-  --warn: #fbb315;          /* proposed, open for comment */
+  --warn: #fbb315;          /* proposed or conditional */
   --info: #257de0;          /* recommended, not adopted */
   --idle: #8a8a8a;          /* pending */
 }
