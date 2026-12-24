@@ -2,7 +2,7 @@
 
 *Quotations from the FCC program page are from the version marked "Updated: Wednesday, November 25, 2026".* Part of [Awesome Cyber Trust Mark](../README.md). For what the list covers and what has changed, see the [update log](../UPDATES.md).
 
-This page backs every statement in the scope diagram with the words of the FCC. In each table the left column is the statement and the right column is the official text, quoted exactly. The last section is this list's own caution about what the wording does not settle.
+This page backs every statement in the scope diagram with the words of the FCC. In each table the first column is the statement, the second is the official text, quoted exactly, and the third names the source. The last section is this list's own caution about what the wording does not settle.
 
 ![What the U.S. Cyber Trust Mark program covers: wireless consumer IoT products; the product includes the device and the gateway hardware, companion app and backend that are necessary to use it beyond basic operation; wired-only devices, personal computers, smartphones, routers, FDA-regulated medical devices, NHTSA-regulated motor vehicles, enterprise and industrial products, Covered List equipment and products of listed entities are not covered.](../assets/what-is-certified.png)
 

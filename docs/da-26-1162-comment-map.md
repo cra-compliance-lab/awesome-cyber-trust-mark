@@ -1,6 +1,6 @@
 # Comment map for DA 26-1162
 
-*Covers 25 of the 28 comments with documents that had been posted in PS Docket No. 23-239 by 2026-12-23, 13:00 U.S. Eastern Time. The other three are listed below as not yet read.* Part of [Awesome Cyber Trust Mark](../README.md).
+*Covers 25 of the 28 comments with documents that had been posted in PS Docket No. 23-239 by 2026-12-23, 13:00 U.S. Eastern Time. The other three are listed below as not summarized.* Part of [Awesome Cyber Trust Mark](../README.md).
 
 On 2026-10-27 the FCC's Public Safety and Homeland Security Bureau asked for comment on label design, certification renewal and post-market surveillance for the U.S. Cyber Trust Mark ([Public Notice DA 26-1162](https://docs.fcc.gov/public/attachments/DA-26-1162A1.pdf)). Comment deadline: 2026-12-23. Reply comment deadline: 2027-01-07.
 
@@ -10,7 +10,7 @@ This page sorts the comments by issue, so that a reader can see who said what be
 
 - It is a reading aid. The filings are the record; every name links to the filing in the FCC's Electronic Comment Filing System (ECFS).
 - Each position is summarized in a few words and loses detail and conditions. If a position is described inaccurately or is missing, please open an issue.
-- The list is not complete. Filings posted after the cut-off above are not included, and some filings are listed below as not yet summarized.
+- The list is not complete. Filings posted after the cut-off above are not included, and some filings are listed below as not summarized.
 - **Disclosure:** the maintainer of this list works for The One Lab, which filed one of the comments. Its positions are listed like the others and are marked with a dagger (†) wherever they appear.
 
 ## Contents
@@ -68,7 +68,7 @@ Dates are the "Date Received" shown on each ECFS filing page.
 **Not summarized on this page**
 
 - Thirteen short "express" comments, which have no attached document.
-- Three documents not yet read: [Groberman](https://www.fcc.gov/ecfs/search/search-filings/filing/26110085418), [Telford](https://www.fcc.gov/ecfs/search/search-filings/filing/26110085597) and [IronClad Family](https://www.fcc.gov/ecfs/search/search-filings/filing/26110084817).
+- Three documents not summarized here: [Groberman](https://www.fcc.gov/ecfs/search/search-filings/filing/26110085418), [Telford](https://www.fcc.gov/ecfs/search/search-filings/filing/26110085597) and [IronClad Family](https://www.fcc.gov/ecfs/search/search-filings/filing/26110084817).
 - Filings posted after the cut-off. By 17:00 Eastern Time on 2026-12-23 these included [NTCA](https://www.fcc.gov/ecfs/search/search-filings/filing/26110087520) and [CEDIA](https://www.fcc.gov/ecfs/search/search-filings/filing/26110087505).
 - The Lead Administrator, ioXt Alliance, is not among the 25 commenters. Together with CTA it filed ex parte notices on the registry and on the address that the QR code points to ([2026-11-20](https://www.fcc.gov/ecfs/search/search-filings/filing/26110085075), [2026-11-24](https://www.fcc.gov/ecfs/search/search-filings/filing/26110085293)).
 

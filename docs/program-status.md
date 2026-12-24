@@ -16,6 +16,7 @@ The U.S. Cyber Trust Mark program has rules, administrators and accreditation bo
 - [What DA 26-1162 proposes](#what-da-26-1162-proposes)
 - [Participation from outside the United States](#participation-from-outside-the-united-states)
 - [What to watch next](#what-to-watch-next)
+- [Federal procurement](#federal-procurement)
 
 For what the program covers and excludes, with the official wording, see [scope.md](scope.md).
 
@@ -65,7 +66,7 @@ Notes:
 
 ## What has to happen before the first label
 
-![Timeline and next steps: what has happened since 2023, and the five steps that remain before the first label.](../assets/timeline.png)
+![Timeline and next steps: the dated steps since 2023, and the steps before the first label that have no date yet.](../assets/timeline.png)
 
 Traditional Chinese version: [timeline.zh-Hant.png](../assets/timeline.zh-Hant.png).
 
@@ -128,7 +129,10 @@ Every applicant, wherever it is located, must designate an agent in the United S
 ## What to watch next
 
 - **The Bureau's decision on DA 26-1162.** Comment deadline 2026-12-23; reply comment deadline 2027-01-07. No date is announced for the decision.
-- **The technical requirements notice.** The Bureau has two sets of recommendations before it (June 2025 and October 2026) and has said it will seek comment in a later public notice.
+- **The technical requirements notice.** The Bureau has two sets of recommendations before it (June 2025 and October 2026) and has said it will seek comment in a later public notice. In an [ex parte letter of 2026-11-02](https://www.fcc.gov/ecfs/search/search-filings/filing/26110084000), the Lead Administrator reported that it had urged the Commission to publish the program's technical standards in early January 2027 if at all possible. The FCC has not announced a date.
 - **Final rules** on label design, renewal and post-market surveillance.
 - **The first accreditations and recognitions** of CLAs and CyberLABs, which can only follow the adopted technical requirements.
-- **Federal procurement.** [AHAM's comments](https://www.fcc.gov/ecfs/search/search-filings/filing/26110087456) point to Executive Order 14144, as amended by Executive Order 14306, and to 4 January 2027 as the date from which vendors of consumer IoT products to the federal government are to carry the Mark. AHAM notes that this date arrives before certification is available. Check the orders themselves for the exact text.
+
+## Federal procurement
+
+[AHAM's comments](https://www.fcc.gov/ecfs/search/search-filings/filing/26110087456), filed on 2026-12-22, point to Executive Order 14144, as amended by Executive Order 14306, and to 4 January 2027 as the date by which vendors of consumer IoT products to the federal government are to carry the Mark. The comments say that this timeline cannot practically be met. Check the orders themselves for the exact text.

@@ -80,7 +80,7 @@ Not yet. The FCC says it will set qualification criteria for CLAs outside the Un
 
 ### What are the technical requirements?
 
-They have not been adopted. They will build on NIST IR 8425. Two sets of recommendations are before the FCC: one from June 2025 and the current Lead Administrator's National Label Profile 3.0 from October 2026. The FCC has said it will seek comment on them in a later public notice. *Source: DA 26-1162, para. 6.*
+They have not been adopted. They will build on NIST IR 8425. Two sets of recommendations are before the FCC: one from June 2025 and ioXt's National Label Profile 3.0 from October 2026. The FCC has said it will seek comment on them in a later public notice. *Source: DA 26-1162, para. 6.*
 
 ### Does the test cover only the device?
 
@@ -88,7 +88,7 @@ No. The rules define the product as the device plus the components that are nece
 
 ### Will test reports from other schemes be accepted, such as EN 18031 or ETSI EN 303 645?
 
-This has not been decided. The recommended profile accepts some named certifications for the mobile application and the cloud backend. In the comment round, CTA and PTI asked the FCC to recognize existing certifications or test reports, and CTA asked it to pursue mutual recognition. The FCC says it will work with other federal agencies on international recognition of the label. *Source: FCC program page; see the [comment map](da-26-1162-comment-map.md), section 13.*
+This has not been decided. The recommended profile accepts some named certifications for the mobile application and the cloud backend. In their comments on DA 26-1162, CTA and PTI asked the FCC to recognize existing certifications or test reports, and CTA asked it to pursue mutual recognition. The FCC says it will work with other federal agencies on international recognition of the label. *Source: FCC program page; see the [comment map](da-26-1162-comment-map.md), section 13.*
 
 ### How much will it cost, and how long will it take?
 
@@ -114,7 +114,7 @@ The Mark may be used only after an application has been granted, and the FCC sta
 
 ## Following the proceeding
 
-![Timeline of the U.S. Cyber Trust Mark: the dated steps on the record, and the five steps before the first label that have no date yet.](../assets/timeline.png)
+![Timeline of the U.S. Cyber Trust Mark: the dated steps on the record, and the steps before the first label that have no date yet.](../assets/timeline.png)
 
 ### How can a company give its view to the FCC?
 

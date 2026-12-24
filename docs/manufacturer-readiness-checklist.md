@@ -30,7 +30,7 @@ This checklist is a preparation aid. It does not replace the rules or the requir
 - [ ] The device connects to the internet, can intentionally emit radiofrequency energy, has at least one sensor or actuator, and has at least one network interface such as Wi-Fi or Bluetooth.
 - [ ] It is not a medical device regulated by the U.S. Food and Drug Administration.
 - [ ] It is not a motor vehicle or motor vehicle equipment regulated by the National Highway Traffic Safety Administration.
-- [ ] It is not a wired-only device, a personal computer, a smartphone or a router. The 2024 Order and the FCC program page leave these outside the program's initial scope.
+- [ ] It is not a wired-only device, a personal computer, a smartphone or a router. The 2024 Order and the FCC program page exclude these.
 - [ ] Neither the product nor its producer falls under the exclusions in 47 CFR 8.204:
   - equipment on the FCC Covered List;
   - products made by an entity on the Covered List, the Department of Commerce Entity List or the Department of Defense list of Chinese military companies, or by its affiliates or subsidiaries;
@@ -157,7 +157,7 @@ Each step names its basis: a rule in force, a requirement of the recommended Nat
 5. Give every firmware, application and backend release a version that can be read from a running product. This list's suggestion: it lets a laboratory record exactly what it tested.
 6. Keep a change log that records the security impact of each change. Rule: a record of all changes that may affect compliance is already required (47 CFR 8.215(a)(1)).
 7. Identify the agent for service of process in the United States. Rule: 47 CFR 8.208(i).
-8. Keep the evidence already produced for other schemes, such as test reports for EN 18031 or ETSI EN 303 645. This list's suggestion. Whether the FCC will accept results from other schemes has not been decided. CTA and PTI asked for it in the comment round.
+8. Keep the evidence already produced for other schemes, such as test reports for EN 18031 or ETSI EN 303 645. This list's suggestion. Whether the FCC will accept results from other schemes has not been decided. CTA and PTI asked for it in their comments on DA 26-1162.
 
 ## What not to do yet
 
