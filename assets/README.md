@@ -5,7 +5,7 @@ Explanatory diagrams for [Awesome Cyber Trust Mark](../README.md). They are lice
 | Image | What it shows | Chinese version |
 |---|---|---|
 | `how-it-works.png` | Who does what in the program, the path of a product, and the state of each part | `how-it-works.zh-Hant.png` |
-| `timeline.png` | What has happened since 2023 and what still has to happen before the first label | `timeline.zh-Hant.png` |
+| `timeline.png` | The dated steps since 2023, and the steps before the first label that have no date yet | `timeline.zh-Hant.png` |
 | `what-is-certified.png` | What the program covers: what counts as the "IoT product", examples of covered products, what is outside the product, and what is not covered. Every statement is backed by an official quotation in [`docs/scope.md`](../docs/scope.md) | `what-is-certified.zh-Hant.png` |
 | `social-card.png` | Preview image for links to this repository (1280 x 640), drawn as a facts label. It shows the status words this list uses, not the status itself, so it carries no date | |
 
