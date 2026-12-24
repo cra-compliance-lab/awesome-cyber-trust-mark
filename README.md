@@ -195,7 +195,6 @@ The FCC has not adopted technical requirements or test procedures. DA 26-1162 sa
 
 ## The public record
 
-- [PS Docket No. 23-239 in ECFS][docket-23-239] - Every filing in the program's docket, in the FCC's Electronic Comment Filing System. *Free.*
 - [ECFS standard filing form](https://www.fcc.gov/ecfs/filings/standard) - Where comments and reply comments are filed. No account is needed. *Free.*
 - [PS Docket No. 24-714](https://www.fcc.gov/ecfs/search/search-filings) - The docket for the recognition of accreditation bodies; search for proceeding `24-714`.
 
