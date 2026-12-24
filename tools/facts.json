@@ -1,0 +1,112 @@
+{
+  "about": "Where each fact that can change is written. tools/check_consistency.py verifies that every 'say' text is present in its file, and that no 'retired' text is left in any page or image source. When a fact changes: put the new wording in 'say', move the old wording to 'retired', run the check, and change every file it names.",
+  "facts": [
+    {
+      "id": "coverage",
+      "what": "The latest FCC action that the list reflects",
+      "say": [
+        {"file": "README.md", "text": "Covers FCC actions up to [DA 26-1265]"},
+        {"file": "UPDATES.md", "text": "Covers FCC actions up to [DA 26-1265]"},
+        {"file": "assets/src/diagram.css", "text": "Covers FCC actions up to DA 26-1265."},
+        {"file": "assets/src/diagram.css", "text": "涵蓋至 FCC 文件 DA 26-1265。"}
+      ],
+      "retired": []
+    },
+    {
+      "id": "applications",
+      "what": "Whether product applications are open",
+      "say": [
+        {"file": "README.md", "text": "**No product can carry the Mark yet**"},
+        {"file": "README.md", "text": "| Product applications | **Pending** |"},
+        {"file": "docs/program-status.md", "text": "it is not open yet"},
+        {"file": "docs/manufacturer-readiness-checklist.md", "text": "is not open for applications yet"},
+        {"file": "docs/faq.md", "text": "the FCC has not opened applications"},
+        {"file": "docs/faq.zh-Hant.md", "text": "也還沒有開放申請"},
+        {"file": "assets/src/timeline.html", "text": "Product applications are not open"},
+        {"file": "assets/src/timeline.zh-Hant.html", "text": "產品申請尚未開放"}
+      ],
+      "retired": []
+    },
+    {
+      "id": "technical-requirements",
+      "what": "Whether the FCC has adopted technical requirements and test procedures",
+      "say": [
+        {"file": "README.md", "text": "| Technical requirements and test procedures | **Recommended**, not adopted |"},
+        {"file": "README.md", "text": "The FCC has not adopted technical requirements or test procedures."},
+        {"file": "docs/manufacturer-readiness-checklist.md", "text": "not adopted by the FCC"},
+        {"file": "docs/faq.md", "text": "They have not been adopted."},
+        {"file": "docs/faq.zh-Hant.md", "text": "還沒有通過。技術要求會以 NIST IR 8425 為基礎。"},
+        {"file": "assets/src/how-it-works.html", "text": "Technical requirements not adopted"},
+        {"file": "assets/src/how-it-works.zh-Hant.html", "text": "技術要求尚未通過"}
+      ],
+      "retired": []
+    },
+    {
+      "id": "laboratories",
+      "what": "How many testing laboratories are recognized",
+      "say": [
+        {"file": "README.md", "text": "**Pending**: none recognized"},
+        {"file": "docs/program-status.md", "text": "| Testing laboratories | None recognized yet |"},
+        {"file": "docs/manufacturer-readiness-checklist.md", "text": "No laboratory has been recognized yet"},
+        {"file": "docs/faq.md", "text": "no testing laboratory has been recognized"},
+        {"file": "docs/faq.zh-Hant.md", "text": "還沒有任何測試實驗室獲得認可"},
+        {"file": "assets/src/how-it-works.html", "text": "None yet"},
+        {"file": "assets/src/how-it-works.zh-Hant.html", "text": "尚無"}
+      ],
+      "retired": []
+    },
+    {
+      "id": "label-administrators",
+      "what": "How many Cybersecurity Label Administrators there are, and their state",
+      "say": [
+        {"file": "README.md", "text": "**Done, conditionally**: 12 entities"},
+        {"file": "docs/program-status.md", "text": "12 entities, conditionally approved"},
+        {"file": "docs/faq.md", "text": "Twelve entities hold conditional approval"},
+        {"file": "docs/faq.zh-Hant.md", "text": "有 12 家機構取得有條件核准"},
+        {"file": "assets/src/how-it-works.html", "text": "12, conditional"},
+        {"file": "assets/src/how-it-works.zh-Hant.html", "text": "12 家，有條件"}
+      ],
+      "retired": []
+    },
+    {
+      "id": "lead-administrator",
+      "what": "Who the Lead Administrator is",
+      "say": [
+        {"file": "README.md", "text": "**Done**: ioXt Alliance since 2026-04-13"},
+        {"file": "README.md", "text": "ioXt Alliance since April 2026."},
+        {"file": "docs/faq.md", "text": "ioXt Alliance since April 2026"},
+        {"file": "docs/faq.zh-Hant.md", "text": "自 2026 年 4 月起是 ioXt Alliance"},
+        {"file": "assets/src/how-it-works.html", "text": "ioXt Alliance"},
+        {"file": "assets/src/how-it-works.zh-Hant.html", "text": "ioXt Alliance"}
+      ],
+      "retired": []
+    },
+    {
+      "id": "accreditation-bodies",
+      "what": "Which accreditation bodies are recognized",
+      "say": [
+        {"file": "README.md", "text": "**Done**: A2LA and ANAB"},
+        {"file": "docs/glossary.md", "text": "A2LA and ANAB since September 2026"},
+        {"file": "assets/src/how-it-works.html", "text": "A2LA and ANAB"},
+        {"file": "assets/src/how-it-works.zh-Hant.html", "text": "A2LA 和 ANAB"}
+      ],
+      "retired": []
+    },
+    {
+      "id": "detailed-rules",
+      "what": "The state of the rules on label design, renewal and post-market surveillance, and the deadlines of the comment round",
+      "say": [
+        {"file": "README.md", "text": "Comment deadline 2026-12-23; reply comment deadline 2027-01-07"},
+        {"file": "docs/program-status.md", "text": "Comment deadline 2026-12-23; reply comment deadline 2027-01-07"},
+        {"file": "docs/da-26-1162-comment-map.md", "text": "Comment deadline: 2026-12-23. Reply comment deadline: 2027-01-07."},
+        {"file": "docs/faq.md", "text": "comments 2026-12-23, reply comments 2027-01-07"},
+        {"file": "docs/faq.zh-Hant.md", "text": "意見 2026-12-23，回覆意見 2027-01-07"},
+        {"file": "assets/src/how-it-works.html", "text": "Details proposed"},
+        {"file": "assets/src/how-it-works.zh-Hant.html", "text": "細節提案中"},
+        {"file": "assets/src/timeline.html", "text": "Final rules on the details of label design, renewal and post-market surveillance."},
+        {"file": "assets/src/timeline.zh-Hant.html", "text": "標籤設計、換證和上市後監督細節的最終規則。"}
+      ],
+      "retired": []
+    }
+  ]
+}
