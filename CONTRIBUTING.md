@@ -31,7 +31,8 @@ Thank you for helping. This list aims to be an accurate, sourced and current gui
 - **Link to the primary source.** For FCC documents use fcc.gov, docs.fcc.gov, ecfr.gov or federalregister.gov. For filings use the ECFS filing page.
 - **State the status** with one of these words: *Final*, *Done*, *Proposed*, *Recommended*, *Pending*. See the README for their meaning.
 - **Keep it factual.** One or two sentences on what the resource is and why it matters for the program.
-- **Date it.** If you change a statement of fact, update the "last checked" line of that page.
+- **Date events, not the present.** Give the date of the FCC action or the filing. Do not write "as of", "currently" or "today": a sentence should stay true until the program changes, not until the calendar does.
+- **Log it.** If you change a statement of fact, add a line to the [update log](UPDATES.md).
 
 Entry format:
 
